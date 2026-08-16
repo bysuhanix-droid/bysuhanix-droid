@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="30" viewBox="0 0 480 30">
+  <circle cx="14" cy="15" r="5" fill="#7cf7b3">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="30" y="20" font-family="'Courier New', monospace" font-size="13" fill="#c9b8ea">currently exploring applied ML &amp; cloud security</text>
+</svg>
